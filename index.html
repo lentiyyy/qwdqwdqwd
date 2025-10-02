@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор матриц для вышмата</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Калькулятор матриц хд</h1>
+        
+        <div class="input-section">
+            <div class="matrix-input">
+                <h3>Матрица A</h3>
+                <textarea id="matrixA" placeholder="Введите матрицу A
+Например: 
+1 2 3
+4 5 6
+7 8 9" rows="4" cols="20"></textarea>
+            </div>
+            
+            <div class="operation-select">
+                <select id="operation">
+                    <option value="add">Сложение (A + B)</option>
+                    <option value="multiply">Умножение (A × B)</option>
+                    <option value="determinant">Определитель</option>
+                    <option value="transpose">Транспонирование</option>
+                    <option value="inverse">Обратная матрица</option>
+                </select>
+            </div>
+            
+            <div class="matrix-input" id="matrixBContainer">
+                <h3>Матрица B</h3>
+                <textarea id="matrixB" placeholder="Введите матрицу B
+Например: 
+9 8 7
+6 5 4
+3 2 1" rows="4" cols="20"></textarea>
+            </div>
+        </div>
+        
+        <button onclick="calculate()">Вычислить</button>
+        
+        <div class="result-section">
+            <h3>Результат:</h3>
+            <div id="result" class="result"></div>
+        </div>
+    </div>
+
+    <script src="app.py"></script>
+</body>
+</html>
